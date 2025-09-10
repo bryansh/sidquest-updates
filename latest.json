@@ -1,0 +1,23 @@
+{
+  "version": "0.1.0",
+  "notes": "Initial release",
+  "pub_date": "2025-01-09T00:00:00Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "",
+      "url": "https://github.com/bryansh/sidquest/releases/download/v0.1.0/sidquest_0.1.0_aarch64.dmg"
+    },
+    "darwin-x86_64": {
+      "signature": "",
+      "url": "https://github.com/bryansh/sidquest/releases/download/v0.1.0/sidquest_0.1.0_x64.dmg"
+    },
+    "linux-x86_64": {
+      "signature": "",
+      "url": "https://github.com/bryansh/sidquest/releases/download/v0.1.0/sidquest_0.1.0_amd64.AppImage"
+    },
+    "windows-x86_64": {
+      "signature": "",
+      "url": "https://github.com/bryansh/sidquest/releases/download/v0.1.0/sidquest_0.1.0_x64-setup.exe"
+    }
+  }
+}
